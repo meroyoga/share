@@ -1,0 +1,354 @@
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Share the invitation to join the waitlist for Mette's new holistic health app for women.">
+
+  <title>Sharing is caring | Meroyoga</title>
+
+  <style>
+    :root {
+      --navy: #232f52;
+      --burgundy: #64233c;
+      --background: #f5eee8;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--black);
+      background-color: var(--background);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    /* TOP NOTIFICATION BAR */
+
+    .announcement {
+      padding: 12px 20px;
+      background-color: var(--navy);
+      color: var(--white);
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .announcement a {
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    /* PAGE BACKGROUND */
+
+    .page {
+      min-height: calc(100vh - 45px);
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: clamp(28px, 6vw, 88px);
+
+      background-color: var(--background);
+      background-image: url("images/share-page-background.jpg");
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+
+    /* TEXT BOX */
+
+    .content {
+      width: min(100%, 520px);
+      padding: clamp(28px, 5vw, 54px);
+
+      background-color: var(--background);
+      border-radius: 12px;
+
+      box-shadow: 0 12px 45px rgba(35, 47, 82, 0.08);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      font-size: 12px;
+      font-weight: 650;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 22px;
+      color: var(--black);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(36px, 5vw, 50px);
+      font-weight: 500;
+      line-height: 1.12;
+    }
+
+    p {
+      margin: 0 0 17px;
+    }
+
+    .italic-text {
+      font-style: italic;
+    }
+
+    /* BUTTONS */
+
+    .actions {
+      display: grid;
+      gap: 12px;
+      margin: 20px 0 24px;
+    }
+
+    button,
+    .signup-link {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 20px;
+
+      border: 1px solid var(--navy);
+      border-radius: 12px;
+
+      background-color: var(--navy);
+      color: var(--white);
+
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 650;
+      text-align: center;
+      text-decoration: none;
+
+      cursor: pointer;
+      transition: background-color 0.2s ease,
+                  border-color 0.2s ease,
+                  transform 0.2s ease;
+    }
+
+    button:hover,
+    .signup-link:hover {
+      opacity: 0.9;
+    }
+
+    button:active,
+    .signup-link:active {
+      transform: translateY(1px);
+    }
+
+    /* COPY BUTTON AFTER CLICK */
+
+    button.copied {
+      background-color: var(--burgundy);
+      border-color: var(--burgundy);
+    }
+
+    /* CONFIRMATION MESSAGE */
+
+    .confirmation {
+      min-height: 1.5em;
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    /* SIGNATURE */
+
+    .signoff {
+      margin-top: 28px;
+    }
+
+    .signature {
+      margin: 0;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 640px) {
+
+      .announcement {
+        padding: 11px 15px;
+        font-size: 12px;
+      }
+
+      .page {
+        min-height: calc(100vh - 42px);
+        padding: 28px 18px;
+
+        background-position: right center;
+      }
+
+      .content {
+        width: 100%;
+        padding: 30px 24px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP NOTIFICATION BAR -->
+
+  <div class="announcement">
+    <a href="https://meroyoga.thrivecart.com/new-app-resource/?coupon=WAITLIST">
+
+      An app like no other. Holistic support for calmer, clearer everyday living. Coming soon!
+
+    </a>
+  </div>
+
+
+  <!-- MAIN PAGE -->
+
+  <main class="page">
+
+    <section class="content" aria-labelledby="page-title">
+
+      <h1 id="page-title">
+        Sharing is caring.
+      </h1>
+
+      <p>
+        I'm bringing a new holistic health app to life, created especially for women to help them find more calm, clarity and balance in everyday life.
+      </p>
+
+      <p class="italic-text">
+        Know someone who might love it too?
+      </p>
+
+      <p>
+        Share the invitation to join the waitlist and be among the first to receive an invitation to become a founding member.
+      </p>
+
+
+      <!-- COPY CONFIRMATION -->
+
+      <p
+        class="confirmation"
+        id="confirmation"
+        role="status"
+        aria-live="polite">
+      </p>
+
+
+      <!-- BUTTONS -->
+
+      <div class="actions">
+
+        <button id="copy-button" type="button">
+          Copy waitlist link
+        </button>
+
+        <a
+          class="signup-link"
+          href="https://meroyoga.thrivecart.com/new-app-resource/?coupon=WAITLIST">
+
+          Visit the waitlist
+
+        </a>
+
+      </div>
+
+
+      <!-- SIGNATURE -->
+
+      <div class="signoff">
+
+        <p>With love and kindness,</p>
+
+        <p class="signature">Mette</p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- COPY LINK FUNCTION -->
+
+  <script>
+
+    const waitlistUrl =
+      "https://meroyoga.thrivecart.com/new-app-resource/?coupon=WAITLIST";
+
+    const copyButton =
+      document.getElementById("copy-button");
+
+    const confirmation =
+      document.getElementById("confirmation");
+
+
+    async function copyWaitlistLink() {
+
+      try {
+
+        if (navigator.clipboard && window.isSecureContext) {
+
+          await navigator.clipboard.writeText(waitlistUrl);
+
+        } else {
+
+          const field = document.createElement("textarea");
+
+          field.value = waitlistUrl;
+          field.setAttribute("readonly", "");
+
+          field.style.position = "absolute";
+          field.style.left = "-9999px";
+
+          document.body.appendChild(field);
+
+          field.select();
+
+          const copied = document.execCommand("copy");
+
+          document.body.removeChild(field);
+
+          if (!copied) {
+            throw new Error("Copy unsuccessful");
+          }
+
+        }
+
+        confirmation.textContent =
+          "Link copied. Thank you for helping me spread the word!";
+
+        copyButton.classList.add("copied");
+
+      } catch (error) {
+
+        confirmation.textContent =
+          "Copying wasn't successful. Please copy this link: " + waitlistUrl;
+
+      }
+
+    }
+
+
+    copyButton.addEventListener("click", copyWaitlistLink);
+
+  </script>
+
+</body>
+</html>
